@@ -46,7 +46,7 @@ Tooling     ██████████████████░░░░  
 | [**Offensive Skills**](https://github.com/Jonathan-Elias/offensive-skills) | 39 offensive security skills for Claude Code — web, binary, Windows, OSINT, red team | Claude Code |
 | [**CVE Hunt**](https://github.com/Jonathan-Elias/cve-hunt-skill) | OSS vulnerability research & responsible disclosure automation | Shell, Semgrep |
 | [**Vigil**](https://github.com/Jonathan-Elias/vigil) | Multi-tenant vulnerability management engine (Rust + FastAPI) | Rust, Python |
-| [**Iron GVuln**](https://github.com/Jonathan-Elias/Iron-GVuln) | Vulnerability management platform for MSSP operations | Node.js, React, PostgreSQL |
+| [**EAD Platform**](https://github.com/Jonathan-Elias/ead-platform) | Online course platform with video, JWT access control, SSO | Node.js, React, TypeScript |
 
 ### Stats
 
